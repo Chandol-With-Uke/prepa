@@ -19,7 +19,7 @@ export const Homepage = () => {
     <main className="bg-background ">
       <div className="flex p-6 ">
         <div className=" items-center  w-full  p-3 justify-between flex">
-          <h1 className="text-2xl italic font-bold flex ">Todo app </h1>
+          <h1 className="text-2xl italic font-bold flex ">Todas app </h1>
           <div>
             <Button className=" rounded-full p-3 h-full ">
               <Sun />
